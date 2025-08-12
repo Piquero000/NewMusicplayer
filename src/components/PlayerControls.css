@@ -1,0 +1,23 @@
+
+.player-controls {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+.player-controls button {
+  background: linear-gradient(135deg, #636363 0%, #a2ab58 100%);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  font-size: 1.7rem;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(30, 60, 114, 0.15);
+  transition: background 0.2s, transform 0.2s;
+}
+.player-controls button:hover {
+  background: linear-gradient(135deg, #a2ab58 0%, #636363 100%);
+  transform: scale(1.08);
+}
